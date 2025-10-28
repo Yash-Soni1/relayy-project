@@ -4,7 +4,6 @@ import { cn } from "@/lib/utils"
 function Input({ className, type, ...props }: React.ComponentProps<"input">) {
   return (
     <input
-      fdprocessedid="a2yo7d"
       type={type}
       data-slot="input"
       className={cn(

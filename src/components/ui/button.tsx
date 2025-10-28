@@ -52,7 +52,6 @@ function Button({
 
   return (
     <Comp
-      fdprocessedid="l1670i"
       data-slot="button"
       className={cn(buttonVariants({ variant, size, className }))}
       {...props}
